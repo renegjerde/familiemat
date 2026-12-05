@@ -1,3 +1,12 @@
+# Familiemat v92 – gjenopprett utelatte handlelistebidrag
+
+## Nytt i v92
+- Utelatte kildebidrag beholdes i en egen gjenopprettbar oversikt.
+- Handlelisten viser knappen «Utelatte varer og ingredienser» når minst ett bidrag er slått av.
+- Hvert bidrag kan gjenopprettes separat; mengden beregnes på nytt.
+- Kildevalgene ligger fortsatt i `shoppingHidden` og følger eksisterende ukeplan-/familiesynkronisering.
+- Ingen ny SQL-migrering er nødvendig.
+
 # Familiemat v91 – vis og juster kildene i handlelisten
 
 ## Nytt i v91

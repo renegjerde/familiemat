@@ -273,3 +273,12 @@
 .source-option-text strong{font-size:15px}
 .source-option-text small{font-size:13px;color:var(--muted,#77716a)}
 .source-help{margin-top:8px}
+
+/* v92: recover excluded shopping-list sources */
+.excluded-open{margin:0 0 12px}
+.excluded-source-list{display:flex;flex-direction:column;gap:9px;margin:15px 0}
+.excluded-source-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border:1px solid var(--line,#e6ddd3);border-radius:13px;background:#fff}
+.excluded-source-row .source-option-text{display:flex;flex-direction:column;gap:4px;min-width:0}
+.excluded-source-row .source-option-text strong{font-size:15px}
+.excluded-source-row .source-option-text small{font-size:13px;color:var(--muted,#77716a)}
+.excluded-source-row .small-btn{flex:0 0 auto;padding:9px 12px;min-height:38px}

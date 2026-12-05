@@ -1,3 +1,12 @@
+# Familiemat v91 – vis og juster kildene i handlelisten
+
+## Nytt i v91
+- Tre-prikkersmenyen i handlelisten har «Se kilder og juster mengde».
+- Viser hvert bidrag fra oppskrifter (med ukedag), Fast handel og Basisvarer.
+- Hver kilde kan slås av/på separat. Handlelistens summerte mengde beregnes på nytt.
+- Kildevalg lagres i `shoppingHidden` på ukeplanen og synkroniseres via eksisterende familiedeling.
+- Ingen ny SQL-migrering er nødvendig.
+
 # Familiemat v90 – søk i basisvarer
 
 ## Nytt i v90
